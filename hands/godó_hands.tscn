@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://dpam5xwxbmwcv" path="res://hands/recieve_signals.gd" id="3_a0joh"]
 [ext_resource type="PackedScene" uid="uid://bo3p0qs3gk7ji" path="res://hands/analog.tscn" id="4_7x46j"]
 [ext_resource type="PackedScene" uid="uid://gv263vu7wvna" path="res://hands/godot_plushy.tscn" id="5_rno2n"]
+[ext_resource type="Script" uid="uid://bfrlpbsqg5lqr" path="res://addons/godot-xr-tools/objects/pickable.gd" id="6_2of5o"]
 [ext_resource type="Script" uid="uid://ox8smfnahvcm" path="res://hands/xr_camera_3d.gd" id="6_i4n1a"]
 [ext_resource type="Script" uid="uid://e0tg3ajyvad4" path="res://hands/hand.gd" id="7_2sspw"]
 [ext_resource type="Script" uid="uid://muj58x3jqroj" path="res://addons/hand_pose_detector/hand_pose_detector.gd" id="8_osuj2"]
@@ -18,16 +19,6 @@
 [ext_resource type="PackedScene" uid="uid://bnf6crykenhd2" path="res://addons/hand_pose_detector/hands/RightHandHumanoid.gltf" id="16_n6pw6"]
 [ext_resource type="PackedScene" uid="uid://df5hynbooj1uj" path="res://addons/hand_pose_detector/hand_pose_detector.tscn" id="17_f4vkd"]
 [ext_resource type="PackedScene" uid="uid://b4ysuy43poobf" path="res://addons/godot-xr-tools/functions/function_pickup.tscn" id="18_njldn"]
-[ext_resource type="Script" uid="uid://dbe1iqxprucsh" path="res://scripts/pickup.gd" id="19_2of5o"]
-
-[sub_resource type="BoxMesh" id="BoxMesh_y0q8s"]
-size = Vector3(0.029833984, 0.040014647, 0.04169922)
-
-[sub_resource type="BoxMesh" id="BoxMesh_2of5o"]
-size = Vector3(0.029833984, 0.029284667, 0.101416014)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_big7s"]
-size = Vector3(0.036474608, 0.06965332, 0.1)
 
 [sub_resource type="Resource" id="Resource_c8e3v"]
 script = ExtResource("11_cvdvv")
@@ -229,6 +220,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.23705852, -0.0046572834, -0
 
 [node name="godot_plushy" parent="content" unique_id=1896223643 instance=ExtResource("5_rno2n")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.019337118, 0.19271566, -0.49581215)
+collision_layer = 4
+script = ExtResource("6_2of5o")
 
 [node name="on_off" parent="content" unique_id=1119412009 instance=ExtResource("1_246bf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35073173, 0, -0.48942775)
@@ -260,22 +253,6 @@ horizontal_alignment = 1
 [node name="label3" parent="content" unique_id=989036658 instance=ExtResource("2_2of5o")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3963589, 0.2808963, -0.49108338)
 text = "Godó HANDs"
-
-[node name="pickup" type="Area3D" parent="content" unique_id=669237981]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1918703, 0.092410296, -0.50459063)
-script = ExtResource("19_2of5o")
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="content/pickup" unique_id=2011752979]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.013500974, -0.031794455, 0.029150397)
-mesh = SubResource("BoxMesh_y0q8s")
-
-[node name="MeshInstance3D2" type="MeshInstance3D" parent="content/pickup" unique_id=1252937379]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.013500974, 0.0023824498, -0.00070798397)
-mesh = SubResource("BoxMesh_2of5o")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="content/pickup" unique_id=1067482277]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.011889651, -0.015173346, 0)
-shape = SubResource("BoxShape3D_big7s")
 
 [node name="XROrigin3D" type="XROrigin3D" parent="." unique_id=811185315]
 
@@ -433,7 +410,6 @@ environment = SubResource("Environment_c4jos")
 [connection signal="value_changed" from="content/play" to="content/recieve_signals" method="_on_play_value_changed"]
 [connection signal="value_changed" from="content/on_off" to="content/recieve_signals" method="_on_button_1_value_changed"]
 [connection signal="value_changed" from="content/toggle" to="content/recieve_signals" method="_on_button_2_value_changed"]
-[connection signal="area_entered" from="content/pickup" to="content/pickup" method="_on_area_entered"]
 [connection signal="pose_ended" from="XROrigin3D/left/HandPoseDetector" to="XROrigin3D/left" method="_on_hand_pose_detector_pose_ended"]
 [connection signal="pose_started" from="XROrigin3D/left/HandPoseDetector" to="XROrigin3D/left" method="_on_hand_pose_detector_pose_started"]
 [connection signal="pose_ended" from="XROrigin3D/right/HandPoseDetector" to="XROrigin3D/right" method="_on_hand_pose_detector_pose_ended"]
