@@ -4,7 +4,12 @@
 [ext_resource type="PackedScene" uid="uid://c24mf6vn80ga2" path="res://aquasample_assets/mayfly_nymph.fbx" id="1_qwysc"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_qwysc"]
-size = Vector3(0.06, 0.035934813, 0.143)
+size = Vector3(0.06, 0.040916625, 0.143)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_y0q8s"]
+top_radius = 0.0
+bottom_radius = 0.001
+height = 0.01
 
 [node name="MayflyNymph" type="RigidBody3D" unique_id=1265149966]
 collision_layer = 4
@@ -15,5 +20,53 @@ script = ExtResource("1_2igqo")
 transform = Transform3D(-0.06, 0, -5.2453664e-09, 0, 0.06, 0, 5.2453664e-09, 0, -0.06, -5.3873377e-09, 0, -0.06162395)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=819091494]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.006632693, -0.03265135)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.004141787, -0.03265135)
 shape = SubResource("BoxShape3D_qwysc")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1839944981]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -0.011472523, -5.014799e-10, -0.033393405)
+mesh = SubResource("CylinderMesh_y0q8s")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=836344501]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -0.011472523, -5.014799e-10, -0.025963344)
+mesh = SubResource("CylinderMesh_y0q8s")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="." unique_id=295389159]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -0.011472523, -5.014799e-10, -0.019445956)
+mesh = SubResource("CylinderMesh_y0q8s")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="." unique_id=794742218]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -0.011472523, -5.014799e-10, -0.013913959)
+mesh = SubResource("CylinderMesh_y0q8s")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="." unique_id=1456608845]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -0.011472523, -5.014799e-10, -0.006329432)
+mesh = SubResource("CylinderMesh_y0q8s")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="." unique_id=988074199]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -0.010130227, -4.4280626e-10, 0.00011626631)
+mesh = SubResource("CylinderMesh_y0q8s")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="." unique_id=2014846613]
+transform = Transform3D(4.371139e-08, 1, -8.742278e-08, 1, -4.371139e-08, 0, -3.821371e-15, -8.742278e-08, -1, 0.01170947, 9.849176e-10, -0.033393405)
+mesh = SubResource("CylinderMesh_y0q8s")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="." unique_id=691724404]
+transform = Transform3D(4.371139e-08, 1, -8.742278e-08, 1, -4.371139e-08, 0, -3.821371e-15, -8.742278e-08, -1, 0.01170947, 9.849176e-10, -0.025963344)
+mesh = SubResource("CylinderMesh_y0q8s")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="." unique_id=1313393894]
+transform = Transform3D(4.371139e-08, 1, -8.742278e-08, 1, -4.371139e-08, 0, -3.821371e-15, -8.742278e-08, -1, 0.01170947, 9.849176e-10, -0.019445956)
+mesh = SubResource("CylinderMesh_y0q8s")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="." unique_id=1057982737]
+transform = Transform3D(4.371139e-08, 1, -8.742278e-08, 1, -4.371139e-08, 0, -3.821371e-15, -8.742278e-08, -1, 0.01170947, 9.849176e-10, -0.013913958)
+mesh = SubResource("CylinderMesh_y0q8s")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="." unique_id=1442599339]
+transform = Transform3D(4.371139e-08, 1, -8.742278e-08, 1, -4.371139e-08, 0, -3.821371e-15, -8.742278e-08, -1, 0.01170947, 9.849176e-10, -0.0063294317)
+mesh = SubResource("CylinderMesh_y0q8s")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="." unique_id=11808679]
+transform = Transform3D(4.371139e-08, 1, -8.742278e-08, 1, -4.371139e-08, 0, -3.821371e-15, -8.742278e-08, -1, 0.010670718, 1.0303229e-09, 0.00011626687)
+mesh = SubResource("CylinderMesh_y0q8s")

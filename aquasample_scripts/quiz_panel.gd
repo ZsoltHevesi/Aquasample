@@ -47,7 +47,7 @@ func _show_question() -> void:
 func _set_button(b: Area3D, visible_on: bool, caption: String) -> void:
 	b.visible = visible_on
 	b.monitoring = visible_on   # invisible buttons must not be poke-able
-	b.get_node("Caption").text = caption
+	b.get_node("caption").text = caption
 
 func _answer(i: int) -> void:
 	if _locked or not active:
@@ -58,7 +58,7 @@ func _answer(i: int) -> void:
 	if ok:
 		_correct += 1
 	feedback.text = ("Correct! " if ok else "Not quite. ") + q.why
-	await get_tree().create_timer(1.8).timeout
+	await get_tree().create_timer(7).timeout
 	if not active:
 		return
 	_q += 1

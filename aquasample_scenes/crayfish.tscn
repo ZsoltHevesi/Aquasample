@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://b0xsqoo4hkp2m"]
 
 [ext_resource type="Script" uid="uid://dm4ryv0jmmwho" path="res://aquasample_scripts/creature.gd" id="1_337xy"]
+[ext_resource type="Material" uid="uid://b8ktn33mg73dv" path="res://aquasample_assets/crayfish_blue.tres" id="2_yw0yj"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gmk0e"]
 resource_name = "Material"
@@ -129,6 +130,11 @@ shadow_mesh = SubResource("ArrayMesh_bkt6f")
 [sub_resource type="BoxShape3D" id="BoxShape3D_y0q8s"]
 size = Vector3(0.18, 0.08938846, 0.23381348)
 
+[sub_resource type="CylinderMesh" id="CylinderMesh_337xy"]
+top_radius = 0.0
+bottom_radius = 0.001
+height = 0.01
+
 [node name="Crayfish" type="RigidBody3D" unique_id=321720867]
 collision_layer = 4
 gravity_scale = 0.6
@@ -142,3 +148,43 @@ skeleton = NodePath("")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=897966568]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.020698383, -0.05447998)
 shape = SubResource("BoxShape3D_y0q8s")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="." unique_id=1421639087]
+transform = Transform3D(-1.9507223, -3.3787498, -2.2525, 3.9014444, -2.2525003, 0, -1.1262501, -1.9507222, 3.9014444, -0.035521537, -0.0031848643, -0.06382631)
+mesh = SubResource("CylinderMesh_337xy")
+surface_material_override/0 = ExtResource("2_yw0yj")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="." unique_id=1095154718]
+transform = Transform3D(-1.9507223, -3.3787498, -2.2525, 3.9014444, -2.2525003, 0, -1.1262501, -1.9507222, 3.9014444, -0.035521537, -0.0031848643, -0.051238906)
+mesh = SubResource("CylinderMesh_337xy")
+surface_material_override/0 = ExtResource("2_yw0yj")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="." unique_id=234619605]
+transform = Transform3D(-1.9507223, -3.3787498, -2.2525, 3.9014444, -2.2525003, 0, -1.1262501, -1.9507222, 3.9014444, -0.035521537, -0.0031848643, -0.03740828)
+mesh = SubResource("CylinderMesh_337xy")
+surface_material_override/0 = ExtResource("2_yw0yj")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="." unique_id=1395455768]
+transform = Transform3D(-1.9507223, -3.3787498, -2.2525, 3.9014444, -2.2525003, 0, -1.1262501, -1.9507222, 3.9014444, -0.03280405, -0.0031848643, -0.02424581)
+mesh = SubResource("CylinderMesh_337xy")
+surface_material_override/0 = ExtResource("2_yw0yj")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="." unique_id=2117897750]
+transform = Transform3D(1.9507225, 3.37875, -2.2524998, 3.9014444, -2.2525003, 5.1619136e-08, -1.1262499, -1.9507221, -3.9014444, 0.03374225, -0.0031848643, -0.06382631)
+mesh = SubResource("CylinderMesh_337xy")
+surface_material_override/0 = ExtResource("2_yw0yj")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="." unique_id=822076187]
+transform = Transform3D(1.9507225, 3.37875, -2.2524998, 3.9014444, -2.2525003, 5.1619136e-08, -1.1262499, -1.9507221, -3.9014444, 0.03374225, -0.0031848643, -0.051238906)
+mesh = SubResource("CylinderMesh_337xy")
+surface_material_override/0 = ExtResource("2_yw0yj")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="." unique_id=26636366]
+transform = Transform3D(1.9507225, 3.37875, -2.2524998, 3.9014444, -2.2525003, 5.1619136e-08, -1.1262499, -1.9507221, -3.9014444, 0.03374225, -0.0031848643, -0.03740828)
+mesh = SubResource("CylinderMesh_337xy")
+surface_material_override/0 = ExtResource("2_yw0yj")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="." unique_id=425306410]
+transform = Transform3D(1.9507225, 3.37875, -2.2524998, 3.9014444, -2.2525003, 5.1619136e-08, -1.1262499, -1.9507221, -3.9014444, 0.036459737, -0.0031848643, -0.02424581)
+mesh = SubResource("CylinderMesh_337xy")
+surface_material_override/0 = ExtResource("2_yw0yj")

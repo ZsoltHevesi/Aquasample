@@ -235,28 +235,30 @@ text = "SCOOP"
 font = ExtResource("9_57qmb")
 
 [node name="Shelf" parent="content/Bench" unique_id=744750370 instance=ExtResource("8_vw6d3")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.84768295, 0.32642975, 0.09902927)
+transform = Transform3D(0, 0, 0.99999994, 0, 1, 0, -0.99999994, 0, 0, 0.84768295, 0.034772515, 0.09902927)
 
 [node name="Journal" parent="content/Bench" unique_id=1081721233 instance=ExtResource("7_0y0lf")]
-transform = Transform3D(0.68673766, 0, -0.72690535, 0, 1, 0, 0.72690535, 0, 0.68673766, 1.2194213, 1.1220989, 0.31641954)
+transform = Transform3D(-0.028402865, 0, -0.99959654, 0, 1, 0, 0.99959654, 0, -0.028402865, 0.85160434, 0.46243167, 0.045088455)
+pixel_size = 0.001
 text = "Journal"
 font = ExtResource("9_57qmb")
 
 [node name="Completion" parent="content/Bench" unique_id=626363953 instance=ExtResource("7_0y0lf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1225424, -1.031714)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.14660048, 0.56041956, 0.3481319)
 visible = false
+pixel_size = 0.002
+text = "Complete!"
 
 [node name="QuizPanel" parent="content/Bench" unique_id=1294323563 instance=ExtResource("12_appk0")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8615705, 0)
 
-[node name="label" parent="content" unique_id=89305475 instance=ExtResource("7_0y0lf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.80444074, 0.23983514, -1.3156002)
-pixel_size = 0.001
+[node name="tutorial" parent="content" unique_id=89305475 instance=ExtResource("7_0y0lf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1819618, 0.23983514, -1.5962645)
+pixel_size = 0.002
 text = "Fist = Grab
-
 Open hand = Drop
-
-Index finger = Press"
+Index finger = Press
+Grab to learn"
 font = ExtResource("9_57qmb")
 
 [node name="XROrigin3D" type="XROrigin3D" parent="." unique_id=811185315]

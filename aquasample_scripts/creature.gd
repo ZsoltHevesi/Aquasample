@@ -8,8 +8,7 @@ var _wriggle_t := 0.0
 
 func _ready() -> void:
 	add_to_group("critter")
-	picked_up.connect(func(): if move_tween: move_tween.kill())
-	var ap := find_child("AnimationPlayer", true, false) as AnimationPlayer
+	picked_up.connect(func(_p): if move_tween: move_tween.kill())
 
 func _physics_process(delta: float) -> void:
 	if is_picked_up() or freeze:

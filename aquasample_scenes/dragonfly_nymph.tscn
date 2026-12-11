@@ -285,7 +285,7 @@ blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_vyv23")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_jsk8l"]
-size = Vector3(0.085, 0.042165525, 0.13559374)
+size = Vector3(0.085, 0.049403075, 0.13559374)
 
 [node name="DragonflyNymph" type="RigidBody3D" unique_id=1077981202]
 collision_layer = 4
@@ -331,5 +331,5 @@ mesh = SubResource("ArrayMesh_whty3")
 skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=252528768]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0047226585, -0.028437734)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0011038836, -0.028437734)
 shape = SubResource("BoxShape3D_jsk8l")

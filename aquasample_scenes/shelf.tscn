@@ -1,20 +1,25 @@
 [gd_scene format=3 uid="uid://b37qvsf5u2bt8"]
 
+[ext_resource type="Material" uid="uid://mgup2sjvjhnx" path="res://aquasample_assets/glass.tres" id="1_bxdki"]
+
 [sub_resource type="CylinderMesh" id="CylinderMesh_y0q8s"]
-top_radius = 0.099121094
-bottom_radius = 0.099121094
-height = 0.26583862
+top_radius = 0.20166016
+bottom_radius = 0.20166016
+height = 0.4
 
 [node name="Shelf" type="Node3D" unique_id=744750370]
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=434809915]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.14682375, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.41043633, 0.031896338, -0.010096222)
+material_override = ExtResource("1_bxdki")
 mesh = SubResource("CylinderMesh_y0q8s")
 
 [node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=1444435602]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.14107072, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0425269, 0)
+material_override = ExtResource("1_bxdki")
 mesh = SubResource("CylinderMesh_y0q8s")
 
 [node name="MeshInstance3D3" type="MeshInstance3D" parent="." unique_id=1980194792]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4236101, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.40862677, 0.047464192, -0.0013228953)
+material_override = ExtResource("1_bxdki")
 mesh = SubResource("CylinderMesh_y0q8s")
