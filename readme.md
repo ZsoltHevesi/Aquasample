@@ -1,9 +1,9 @@
 # Aquasample
-## Developers / Team
+## Developer
 - Zsolt Hevesi C22387231, TU858/4
 
 ## Video
-[![YouTube](https://youtube.com)](https://www.youtube.com/watch?v=BlHLasnToGc)
+[![YouTube](http://img.youtube.com/vi/BlHLasnToGc/0.jpg)](https://www.youtube.com/watch?v=BlHLasnToGc)
 
 ## Description of the project
 A game about learning aquatic ecology through finding and inspecting various creatures from a freshwater stream sample using a sampling tray.
@@ -50,8 +50,40 @@ This project is using the Godó Hands repo as a base. Full XR and passthrough wi
 | blue_crayfish_godot.glb | Originally by [jeremy on Poly Pizza](https://poly.pizza/m/30x21FMhpdn), modified |
 
 ## What I am most proud of in the assignment
-First time making a VR game myself, and first time working with XR full passthrough and hand tracking.
-Models
+This is my first time making a VR game myself, and first time working with XR full passthrough and hand tracking.
+The quick models were a lot of fun to make in Blender, as free low-poly style mayfly and dragonfly nymph models are practically non-existent online, so I based my
+models directly on images of real nymph species.
+
+I am also proud of the animated legs of the crayfish I created in Blender, but I was not able to implement it inside of Godot. However, I still briefly
+cover the process of creating this inside of Blender further below.
 
 ## What I learned
+I learned how to use the Quest 3S, developing in Godot using XR passthrough and hand tracking, and the Godot XR Tools addon (and how to expand on the scripts).
 
+I also learned a lot about these creatures myself while working on the assignment. For example, I assumed all dragonfly nymphs had 3 gill tails, but this is actually only true to damselfly species, which often get confused with dragonflies due to being a related species.
+
+I first learned of mayflies and their nymph stage during my time in Interlaken, Switzerland during May, when huge amounts of mayflies grow into their adult stage
+and swarm around the lake, hence their name, and large presence in healthy mountain glacial water. This was the primary inspiration for the project.
+
+<img width="3060" height="4080" alt="mayfly_adult" src="https://github.com/user-attachments/assets/ca6aa71b-9f91-4f52-b88f-6358d3855839" />
+
+Mayfly adult hanging upside down from plants. Photo by me
+
+<img width="908" height="1035" alt="mayfly_husk_edit" src="https://github.com/user-attachments/assets/3ea44378-839f-4192-94a7-39e7db4b56e6" />
+
+Mayfly nymph husks in the water after they hatched into adults, you can see the 3 tail filaments if you look closely. Photo by me
+
+## Crayfish Inverse Kinematics animation (not included in project)
+For this project, I originally added legs to the crayfish model using Inverse Kinematics (IK) Targets and Bézier Circle constraints to drive motion, but I
+was running low on time and couldn't get it working correctly inside of Godot.
+![crayfish.gif](./ezgif_crayfish.gif)
+
+## Proposal submitted earlier:
+A game about learning aquatic ecology through finding and inspecting various creatures from a freshwater stream sample using a sampling tray.
+
+1. Players scoop a net sample from a virtual stream tank and tip it into a tray and a variety of creatures spill out and wriggle around.
+2. The player then learn ways to identify the creature they are inspecting (holding in their hand) by being quizzed on the organism's features.
+3. If they get a feature wrong, they are shown the correct answer and facts about the organism are displayed once the creature is identified.
+4. Once the creature is identified, they are placed in a testing jar where players are quizzed along with a fact card to determine stream health.
+5. Wrong answers explain why.
+6. A stream health score is displayed.
