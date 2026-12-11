@@ -42,7 +42,7 @@ theme/custom_font="uid://cit1v1hi7n43q"
 
 [physics]
 
-3d/default_gravity=0.0
+3d/default_gravity=4.5
 
 [rendering]
 

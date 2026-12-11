@@ -1,8 +1,18 @@
 [gd_scene format=3 uid="uid://cmp1dkuvuatrb"]
 
+[ext_resource type="Script" uid="uid://dm4ryv0jmmwho" path="res://aquasample_scripts/creature.gd" id="1_2igqo"]
 [ext_resource type="PackedScene" uid="uid://c24mf6vn80ga2" path="res://aquasample_assets/mayfly_nymph.fbx" id="1_qwysc"]
 
-[node name="MayflyNymph" type="Node3D" unique_id=113626407]
+[sub_resource type="BoxShape3D" id="BoxShape3D_qwysc"]
+size = Vector3(0.06, 0.047, 0.143)
+
+[node name="MayflyNymph" type="RigidBody3D" unique_id=1265149966]
+gravity_scale = 0.6
+script = ExtResource("1_2igqo")
 
 [node name="mayfly_nymph" parent="." unique_id=648832809 instance=ExtResource("1_qwysc")]
-transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0, 0, 0)
+transform = Transform3D(-0.06, 0, -5.2453664e-09, 0, 0.06, 0, 5.2453664e-09, 0, -0.06, -5.3873377e-09, 0, -0.06162395)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=819091494]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.012165286, -0.03265135)
+shape = SubResource("BoxShape3D_qwysc")

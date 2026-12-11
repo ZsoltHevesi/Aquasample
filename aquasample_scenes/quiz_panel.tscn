@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://dsaayfwiqeiyv"]
+
+[ext_resource type="PackedScene" uid="uid://cf4fvq6d5wdue" path="res://hands/label.tscn" id="1_718uw"]
+[ext_resource type="Script" uid="uid://dugm2j5ngth1h" path="res://aquasample_scripts/quiz_panel.gd" id="1_ysfod"]
+[ext_resource type="PackedScene" uid="uid://2i1nqhynnlm0" path="res://hands/button.tscn" id="2_8c2bn"]
+[ext_resource type="FontFile" uid="uid://cd0db1s1j7js0" path="res://fonts/Minecraft.ttf" id="3_a3scy"]
+
+[node name="QuizPanel" type="Node3D" unique_id=1294323563]
+script = ExtResource("1_ysfod")
+
+[node name="question" parent="." unique_id=258155036 instance=ExtResource("1_718uw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.056306712, 0, 0)
+text = "Question
+"
+font = ExtResource("3_a3scy")
+
+[node name="A0" parent="." unique_id=1119412009 instance=ExtResource("2_8c2bn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11, -0.09, 0)
+
+[node name="caption" parent="A0" unique_id=821610439 instance=ExtResource("1_718uw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.015372045, -0.055727467, 0)
+text = "A0"
+font = ExtResource("3_a3scy")
+
+[node name="A1" parent="." unique_id=178663703 instance=ExtResource("2_8c2bn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.09, 0)
+
+[node name="caption" parent="A1" unique_id=388732947 instance=ExtResource("1_718uw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.015372045, -0.055727467, 0)
+text = "A1
+"
+font = ExtResource("3_a3scy")
+
+[node name="A2" parent="." unique_id=1769480571 instance=ExtResource("2_8c2bn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11, -0.09, 0)
+
+[node name="caption" parent="A2" unique_id=648961997 instance=ExtResource("1_718uw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.015372045, -0.055727467, 0)
+text = "A2
+"
+font = ExtResource("3_a3scy")
+
+[node name="feedback" parent="." unique_id=223462977 instance=ExtResource("1_718uw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.054344893, -0.2, 0)
+text = "Feedback"
+font = ExtResource("3_a3scy")

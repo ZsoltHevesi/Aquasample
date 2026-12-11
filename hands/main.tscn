@@ -15,6 +15,7 @@
 [ext_resource type="Script" uid="uid://muj58x3jqroj" path="res://addons/hand_pose_detector/hand_pose_detector.gd" id="10_xqvhl"]
 [ext_resource type="PackedScene" uid="uid://cmp1dkuvuatrb" path="res://aquasample_scenes/mayfly_nymph.tscn" id="11_0y0lf"]
 [ext_resource type="Resource" uid="uid://ckjd0xa2a240p" path="res://addons/hand_pose_detector/poses/standard_pose_set.tres" id="11_b64vh"]
+[ext_resource type="PackedScene" uid="uid://dsaayfwiqeiyv" path="res://aquasample_scenes/quiz_panel.tscn" id="12_appk0"]
 [ext_resource type="Script" uid="uid://8qemx50ogm7m" path="res://addons/hand_pose_detector/hand_pose_controller.gd" id="12_dtypx"]
 [ext_resource type="Script" uid="uid://by434t17106ou" path="res://addons/hand_pose_detector/hand_pose_action.gd" id="13_dmhyd"]
 [ext_resource type="Resource" uid="uid://dhbqusuodrl3r" path="res://addons/hand_pose_detector/poses/fist.tres" id="14_m6u2v"]
@@ -206,6 +207,7 @@ script = ExtResource("1_4moeb")
 [node name="godot_plushy" parent="content" unique_id=1896223643 instance=ExtResource("2_vw6d3")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -0.019337086, 0.6539943, 1.2391009)
 collision_layer = 4
+gravity_scale = 0.0
 script = ExtResource("3_mlh4q")
 
 [node name="Bench" type="Node3D" parent="content" unique_id=493371572]
@@ -228,13 +230,33 @@ text = "SCOOP"
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.84768295, 0.32642975, 0.09902927)
 
 [node name="Crayfish" parent="content/Bench" unique_id=623440269 instance=ExtResource("9_gly70")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 1.2304614, 0, 1.2429015e-07)
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.70423615, 0, 0.39627677)
 
 [node name="DragonflyNymph" parent="content/Bench" unique_id=1351455312 instance=ExtResource("10_appk0")]
-transform = Transform3D(0.29, 0, 0, 0, 0.29, 0, 0, 0, 0.29, 1.3953856, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9749484, 0, 0.46456224)
 
 [node name="MayflyNymph" parent="content/Bench" unique_id=113626407 instance=ExtResource("11_0y0lf")]
-transform = Transform3D(0.365, 0, 0, 0, 0.365, 0, 0, 0, 0.365, 1.5743412, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1575356, 0, 0.48756868)
+
+[node name="Journal" parent="content/Bench" unique_id=1081721233 instance=ExtResource("7_0y0lf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2194213, 1.1220989, 0)
+text = "Journal"
+
+[node name="Completion" parent="content/Bench" unique_id=626363953 instance=ExtResource("7_0y0lf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1225424, -1.031714)
+visible = false
+
+[node name="QuizPanel" parent="content/Bench" unique_id=1294323563 instance=ExtResource("12_appk0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8615705, 0)
+
+[node name="label" parent="content" unique_id=89305475 instance=ExtResource("7_0y0lf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.80444074, 0.23983514, -1.3156002)
+pixel_size = 0.001
+text = "Fist = Grab
+
+Open hand = Drop
+
+Index finger = Press"
 
 [node name="XROrigin3D" type="XROrigin3D" parent="." unique_id=811185315]
 
