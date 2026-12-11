@@ -33,5 +33,25 @@ Index finger = Press button
 This project is using the Godó Hands repo as a base. Full XR and passthrough with hand tracking.
 * [Hands](https://github.com/skooter500/hands)
 
-- species.gd is a database for creature and quiz data including paths to the creature scenes, quiz questions, answers and facts.
-- 
+- **species.gd** is a database for creature and quiz data including paths to the creature scenes for instancing, quiz questions, answers and facts.
+- **creature.gd** extends XRToolsPickable, and uses light central and impulse torques to mimic "wriggling" movement
+- **quiz_panel.gd** uses three buttons from Godó Hands and controls the buttons and labels (also from Hands) based on a Dictionary from the species.gd DB.
+- **game_manager.gd** manages the overall game state, controlling the stream tank scoop, synching the quiz_panel with the last picked up creature, score and transferring creatures to the identified creature jars.
+
+## List of classes/assets in the project
+| Class/asset | Source |
+|-----------|-----------|
+| species.gd | Self written |
+| creature.gd | Self written |
+| quiz_panel.gd | Self written |
+| game_manager.gd | Self written |
+| dragonfly_nymph.fbx | Self modelled in Blender |
+| mayfly_nymph.fbx | Self modelled in Blender |
+| blue_crayfish_godot.glb | Originally by [jeremy on Poly Pizza](https://poly.pizza/m/30x21FMhpdn), modified |
+
+## What I am most proud of in the assignment
+First time making a VR game myself, and first time working with XR full passthrough and hand tracking.
+Models
+
+## What I learned
+
