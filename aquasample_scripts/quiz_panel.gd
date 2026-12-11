@@ -2,8 +2,8 @@ extends Node3D
 
 signal finished(species_id: StringName, correct: int)
 
-@onready var question: Label3D = $Question
-@onready var feedback: Label3D = $Feedback
+@onready var question: Label3D = $question
+@onready var feedback: Label3D = $feedback
 @onready var buttons: Array = [$A0, $A1, $A2]
 
 var active := false

@@ -6,7 +6,7 @@ const DATA := {
 			{"q": "Does it have big pincers?", "options": ["Yes", "No"], "correct": 0,
 			 "why": "Two big claws = crayfish. Shrimp have none."}],
 		"facts": "Shreds leaves and hunts small prey.\nSome species are invasive, but Ireland has native white-clawed crayfish.", "tolerance": 5 },
-	&"mayflynymph": { "name": "Mayfly nymph", "scene": "res://creatures/mayfly.tscn",
+	&"mayflynymph": { "name": "Mayfly nymph", "scene": "res://aquasample_scenes/mayfly_nymph.tscn",
 		"questions": [
 			{"q": "How many tail filaments?", "options": ["0", "2", "3"], "correct": 2,
 			 "why": "3 tails. Dragonfly nymphs have 0, damselflies 3 flat gills."},

@@ -4,9 +4,10 @@
 [ext_resource type="PackedScene" uid="uid://c24mf6vn80ga2" path="res://aquasample_assets/mayfly_nymph.fbx" id="1_qwysc"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_qwysc"]
-size = Vector3(0.06, 0.047, 0.143)
+size = Vector3(0.06, 0.035934813, 0.143)
 
 [node name="MayflyNymph" type="RigidBody3D" unique_id=1265149966]
+collision_layer = 4
 gravity_scale = 0.6
 script = ExtResource("1_2igqo")
 
@@ -14,5 +15,5 @@ script = ExtResource("1_2igqo")
 transform = Transform3D(-0.06, 0, -5.2453664e-09, 0, 0.06, 0, 5.2453664e-09, 0, -0.06, -5.3873377e-09, 0, -0.06162395)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=819091494]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.012165286, -0.03265135)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.006632693, -0.03265135)
 shape = SubResource("BoxShape3D_qwysc")

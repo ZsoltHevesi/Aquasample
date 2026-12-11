@@ -127,7 +127,7 @@ blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_bkt6f")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_y0q8s"]
-size = Vector3(0.18, 0.074482664, 0.23381348)
+size = Vector3(0.18, 0.08938846, 0.23381348)
 
 [node name="Crayfish" type="RigidBody3D" unique_id=321720867]
 collision_layer = 4
@@ -140,5 +140,5 @@ mesh = SubResource("ArrayMesh_xc6a7")
 skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=897966568]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.013245486, -0.05447998)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.020698383, -0.05447998)
 shape = SubResource("BoxShape3D_y0q8s")

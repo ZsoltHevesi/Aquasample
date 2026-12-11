@@ -3,17 +3,16 @@
 [ext_resource type="Script" uid="uid://dpam5xwxbmwcv" path="res://hands/recieve_signals.gd" id="1_4moeb"]
 [ext_resource type="PackedScene" uid="uid://gv263vu7wvna" path="res://hands/godot_plushy.tscn" id="2_vw6d3"]
 [ext_resource type="Script" uid="uid://bfrlpbsqg5lqr" path="res://addons/godot-xr-tools/objects/pickable.gd" id="3_mlh4q"]
+[ext_resource type="Script" uid="uid://bhosuoi5wrevf" path="res://aquasample_scripts/game_manager.gd" id="4_0y0lf"]
 [ext_resource type="PackedScene" uid="uid://cpspek4nigfvx" path="res://aquasample_scenes/tray.tscn" id="4_osu2o"]
 [ext_resource type="PackedScene" uid="uid://grn77p4uh8hv" path="res://aquasample_scenes/tank.tscn" id="5_gly70"]
 [ext_resource type="PackedScene" uid="uid://2i1nqhynnlm0" path="res://hands/button.tscn" id="6_appk0"]
 [ext_resource type="PackedScene" uid="uid://cf4fvq6d5wdue" path="res://hands/label.tscn" id="7_0y0lf"]
 [ext_resource type="Script" uid="uid://ox8smfnahvcm" path="res://hands/xr_camera_3d.gd" id="8_57qmb"]
 [ext_resource type="PackedScene" uid="uid://b37qvsf5u2bt8" path="res://aquasample_scenes/shelf.tscn" id="8_vw6d3"]
-[ext_resource type="PackedScene" uid="uid://b0xsqoo4hkp2m" path="res://aquasample_scenes/crayfish.tscn" id="9_gly70"]
+[ext_resource type="FontFile" uid="uid://cd0db1s1j7js0" path="res://fonts/Minecraft.ttf" id="9_57qmb"]
 [ext_resource type="Script" uid="uid://e0tg3ajyvad4" path="res://hands/hand.gd" id="9_ra407"]
-[ext_resource type="PackedScene" uid="uid://bx6t2if2yswjb" path="res://aquasample_scenes/dragonfly_nymph.tscn" id="10_appk0"]
 [ext_resource type="Script" uid="uid://muj58x3jqroj" path="res://addons/hand_pose_detector/hand_pose_detector.gd" id="10_xqvhl"]
-[ext_resource type="PackedScene" uid="uid://cmp1dkuvuatrb" path="res://aquasample_scenes/mayfly_nymph.tscn" id="11_0y0lf"]
 [ext_resource type="Resource" uid="uid://ckjd0xa2a240p" path="res://addons/hand_pose_detector/poses/standard_pose_set.tres" id="11_b64vh"]
 [ext_resource type="PackedScene" uid="uid://dsaayfwiqeiyv" path="res://aquasample_scenes/quiz_panel.tscn" id="12_appk0"]
 [ext_resource type="Script" uid="uid://8qemx50ogm7m" path="res://addons/hand_pose_detector/hand_pose_controller.gd" id="12_dtypx"]
@@ -210,37 +209,38 @@ collision_layer = 4
 gravity_scale = 0.0
 script = ExtResource("3_mlh4q")
 
-[node name="Bench" type="Node3D" parent="content" unique_id=493371572]
+[node name="Bench" type="Node3D" parent="content" unique_id=493371572 node_paths=PackedStringArray("tank", "tray", "shelf", "panel", "journal", "completion", "scoop_button")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.7132213, -0.9477228)
+script = ExtResource("4_0y0lf")
+tank = NodePath("tank")
+tray = NodePath("tray")
+shelf = NodePath("Shelf")
+panel = NodePath("QuizPanel")
+journal = NodePath("Journal")
+completion = NodePath("Completion")
+scoop_button = NodePath("scoop")
 
 [node name="tray" parent="content/Bench" unique_id=1357114483 instance=ExtResource("4_osu2o")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.064179316)
 
 [node name="tank" parent="content/Bench" unique_id=1742280218 instance=ExtResource("5_gly70")]
-transform = Transform3D(1, 0, 0, 0, 3.88, 0, 0, 0, 1, -1.0524704, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0524704, 0, 0)
 
-[node name="button" parent="content/Bench" unique_id=1119412009 instance=ExtResource("6_appk0")]
-transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -1.0609488, 0.9279941, 0)
+[node name="scoop" parent="content/Bench" unique_id=1119412009 instance=ExtResource("6_appk0")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -1.0609488, 0.58867884, 0)
 
-[node name="label" parent="content/Bench/button" unique_id=258155036 instance=ExtResource("7_0y0lf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.035, -0.05, 0)
+[node name="label" parent="content/Bench/scoop" unique_id=258155036 instance=ExtResource("7_0y0lf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.037785403, -0.05, 0)
 text = "SCOOP"
+font = ExtResource("9_57qmb")
 
 [node name="Shelf" parent="content/Bench" unique_id=744750370 instance=ExtResource("8_vw6d3")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.84768295, 0.32642975, 0.09902927)
 
-[node name="Crayfish" parent="content/Bench" unique_id=623440269 instance=ExtResource("9_gly70")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.70423615, 0, 0.39627677)
-
-[node name="DragonflyNymph" parent="content/Bench" unique_id=1351455312 instance=ExtResource("10_appk0")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9749484, 0, 0.46456224)
-
-[node name="MayflyNymph" parent="content/Bench" unique_id=113626407 instance=ExtResource("11_0y0lf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1575356, 0, 0.48756868)
-
 [node name="Journal" parent="content/Bench" unique_id=1081721233 instance=ExtResource("7_0y0lf")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2194213, 1.1220989, 0)
+transform = Transform3D(0.68673766, 0, -0.72690535, 0, 1, 0, 0.72690535, 0, 0.68673766, 1.2194213, 1.1220989, 0.31641954)
 text = "Journal"
+font = ExtResource("9_57qmb")
 
 [node name="Completion" parent="content/Bench" unique_id=626363953 instance=ExtResource("7_0y0lf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1225424, -1.031714)
@@ -257,6 +257,7 @@ text = "Fist = Grab
 Open hand = Drop
 
 Index finger = Press"
+font = ExtResource("9_57qmb")
 
 [node name="XROrigin3D" type="XROrigin3D" parent="." unique_id=811185315]
 
@@ -360,6 +361,7 @@ shape = SubResource("CapsuleShape3D_p0kt0")
 
 [node name="CharacterBody3D" type="CharacterBody3D" parent="XROrigin3D/right/RightHandHumanoid2/RightHandHumanoid/Skeleton3D/tip5" unique_id=1698524482]
 transform = Transform3D(1, 2.2204441e-15, 0, 4.440892e-16, 1, 0, 0, -8.881784e-16, 1, 0, 0, 0)
+collision_layer = 2
 
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="XROrigin3D/right/RightHandHumanoid2/RightHandHumanoid/Skeleton3D/tip5/CharacterBody3D" unique_id=330320486]
 transform = Transform3D(-3.7252903e-08, 0, 1, 2.9802322e-08, 1.0000002, 0, -1.0000005, -5.9604645e-08, -4.4703484e-08, 0.003736999, -0.010424666, 0.00012084842)
