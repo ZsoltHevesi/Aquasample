@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cmp1dkuvuatrb"]
+
+[ext_resource type="PackedScene" uid="uid://c24mf6vn80ga2" path="res://aquasample_assets/mayfly_nymph.fbx" id="1_qwysc"]
+
+[node name="MayflyNymph" type="Node3D" unique_id=113626407]
+
+[node name="mayfly_nymph" parent="." unique_id=648832809 instance=ExtResource("1_qwysc")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0, 0, 0)

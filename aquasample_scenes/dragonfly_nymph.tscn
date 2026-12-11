@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bx6t2if2yswjb"]
+
+[ext_resource type="PackedScene" uid="uid://btuvwc0bbq6eu" path="res://aquasample_assets/dragonfly_nymph.fbx" id="1_jsk8l"]
+
+[node name="DragonflyNymph" type="Node3D" unique_id=1351455312]
+
+[node name="dragonfly_nymph" parent="." unique_id=223050254 instance=ExtResource("1_jsk8l")]
+transform = Transform3D(0.245, 0, 0, 0, 0.245, 0, 0, 0, 0.245, 0, 0, 0)

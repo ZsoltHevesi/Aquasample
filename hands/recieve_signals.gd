@@ -7,8 +7,8 @@ var is_recording := false
 var recorded_frames: PackedVector2Array = []
 
 func _ready() -> void:
-	$"../label".text = str($"../on_off".state)
-	$"../label2".text = str($"../toggle".state)
+	#$"../label".text = str($"../on_off".state)
+	#$"../label2".text = str($"../toggle".state)
 	
 	var gen = AudioStreamGenerator.new()
 	gen.mix_rate = AudioServer.get_input_mix_rate()

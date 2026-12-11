@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://grn77p4uh8hv"]
+
+[ext_resource type="Material" uid="uid://mgup2sjvjhnx" path="res://aquasample_assets/glass.tres" id="1_30t3m"]
+[ext_resource type="Material" uid="uid://ccvkksn6kci3c" path="res://aquasample_assets/water.tres" id="2_r873o"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_me67k"]
+size = Vector3(0.03, 0.2, 0.45)
+
+[sub_resource type="BoxMesh" id="BoxMesh_gasaq"]
+size = Vector3(0.56, 0.2, 0.025)
+
+[sub_resource type="BoxMesh" id="BoxMesh_y0q8s"]
+size = Vector3(0.5576172, 0.012054443, 0.4395752)
+
+[sub_resource type="BoxMesh" id="BoxMesh_big7s"]
+size = Vector3(0.52783203, 0.17906934, 0.41884765)
+
+[node name="tank" type="StaticBody3D" unique_id=1357114483]
+transform = Transform3D(1, 0, 0, 0, 3.88, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=2095256051]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.26932573, 0.09203455, 0)
+material_override = ExtResource("1_30t3m")
+mesh = SubResource("BoxMesh_me67k")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="." unique_id=1586620173]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27676058, 0.09203455, 0)
+material_override = ExtResource("1_30t3m")
+mesh = SubResource("BoxMesh_me67k")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="." unique_id=798392900]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.091171026, 0.21256962)
+material_override = ExtResource("1_30t3m")
+mesh = SubResource("BoxMesh_gasaq")
+skeleton = NodePath("../MeshInstance3D")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="." unique_id=207369693]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.091171026, -0.22005296)
+material_override = ExtResource("1_30t3m")
+mesh = SubResource("BoxMesh_gasaq")
+skeleton = NodePath("../MeshInstance3D")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=621215525]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.007003784, 0)
+material_override = ExtResource("1_30t3m")
+mesh = SubResource("BoxMesh_y0q8s")
+
+[node name="water" type="MeshInstance3D" parent="." unique_id=675946225]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0007324219, 0.086351685, -0.00151366)
+material_override = ExtResource("2_r873o")
+mesh = SubResource("BoxMesh_big7s")

@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://b37qvsf5u2bt8"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_y0q8s"]
+top_radius = 0.099121094
+bottom_radius = 0.099121094
+height = 0.26583862
+
+[node name="Shelf" type="Node3D" unique_id=744750370]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=434809915]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.14682375, 0)
+mesh = SubResource("CylinderMesh_y0q8s")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=1444435602]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.14107072, 0)
+mesh = SubResource("CylinderMesh_y0q8s")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="." unique_id=1980194792]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4236101, 0)
+mesh = SubResource("CylinderMesh_y0q8s")
